@@ -1,0 +1,6 @@
+enforcement_layer,mapping_count,share_pct,primary_code_anchor
+Human Export Review,5,31.25,backend/release-scripts/releaseresults & webservice/resultrelease.py
+Network / Firewall Isolation,3,18.75,backend/iptables & VMMode.java
+API / Schema Abstraction,3,18.75,htrc-feature-reader & torchlite-backend
+VM / OS Filesystem Controls,2,12.50,HTRC-DataCapsules secure-mode mounts
+Contractual / Policy-Only,3,18.75,No automated technical control (Terms of Use only)
